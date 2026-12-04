@@ -1,0 +1,19 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Unused teaching files and alternative simulator
+*.m
+dataSimulationA_2*.py
+dataSimulationA(*).py
+tp-slam-*.pdf
+cours-*.pdf
